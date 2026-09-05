@@ -127,6 +127,7 @@ MySQL
 Open
 
 http://localhost/KraftKala
+
 🎯 Learning Outcomes
 
 This project helped strengthen knowledge in:
